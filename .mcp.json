@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hopster": {
+      "type": "http",
+      "url": "https://hopster.app/api/mcp"
+    }
+  }
+}

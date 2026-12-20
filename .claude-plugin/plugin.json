@@ -1,0 +1,27 @@
+{
+  "name": "hopster-events",
+  "displayName": "HopsterEvents",
+  "version": "1.2.0",
+  "description": "Familienausflüge, Veranstaltungen und Ausflugsziele in Münster und im Münsterland finden, merken und planen.",
+  "author": {
+    "name": "Hopster",
+    "email": "kontakt@hopster.app",
+    "url": "https://hopster.app"
+  },
+  "homepage": "https://hopster.app",
+  "repository": "https://github.com/lboel/hopster-plugins",
+  "license": "MIT",
+  "keywords": [
+    "family",
+    "events",
+    "muenster",
+    "muensterland",
+    "kids",
+    "outings"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://hopster.app/ki-assistenten",
+  "supportUrl": "https://hopster.app/kontakt",
+  "privacyPolicyUrl": "https://hopster.app/datenschutz#mcp",
+  "termsOfServiceUrl": "https://hopster.app/nutzungsbedingungen"
+}

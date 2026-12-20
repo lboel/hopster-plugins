@@ -1,0 +1,21 @@
+{
+  "name": "hopster-events",
+  "owner": {
+    "name": "Hopster",
+    "email": "kontakt@hopster.app"
+  },
+  "description": "HopsterEvents – Familien- und Freizeittipps für Münster und das Münsterland.",
+  "plugins": [
+    {
+      "name": "hopster-events",
+      "source": "./",
+      "description": "Veranstaltungen und Ausflugsziele finden, merken und planen.",
+      "category": "lifestyle",
+      "tags": [
+        "events",
+        "family",
+        "muenster"
+      ]
+    }
+  ]
+}
