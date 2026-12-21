@@ -54,9 +54,3 @@ HopsterEvents is the plugin for [Hopster](https://hopster.app). It finds publish
 - **Install:** Claude Code: `/plugin marketplace add lboel/hopster-plugins`, then `/plugin install hopster-events@hopster-events`. Claude web, Desktop and mobile: add `https://hopster.app/api/mcp` as a custom connector. ChatGPT: until the directory listing is live, add it as a custom MCP server in developer mode.
 - **Data:** the package only talks to `https://hopster.app/api/mcp`; widget images load from `hopster.app` and `api.hopster.app`. Nothing is stored locally, and no AI model runs on Hopster's side. Revoke access in Hopster under *Profil → KI-Assistenten verbinden*.
 - **Support:** https://hopster.app/kontakt · **Docs:** https://hopster.app/ki-assistenten · **Privacy:** https://hopster.app/datenschutz#mcp
-
-## Für Maintainer: Paket und Review-Video
-
-`plugin.json` und `mcp.json` sind die Manifeste für das ChatGPT-Paket; `.claude-plugin/` und `.mcp.json` gehören zum Claude-Plugin. Die Basisfelder im ChatGPT-Manifest sind englisch, die deutsche Fassung steht unter `publication.translations["de-DE"]`.
-
-Das Demo-Video für das ChatGPT-Review nimmt der Inhaber auf. Danach die URL des (nicht gelisteten) Videos als `"demo_recording_url": "https://…"` unter `extensions.com.openai.review` in `plugin.json` eintragen und mit `validate.py --require-review-media` prüfen; das Paket baut `scripts/package-hopster-plugin.sh chatgpt`. Ohne Video besteht `validate.py` im normalen Modus und meldet `review_video_provided: false`.
